@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artesanias Rosa Tasilla — Arte Hecho a Mano</title>
+  <!-- Fuentes de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Hoja de Estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========================================
+       HEADER / NAVEGACIÓN
+       ======================================== -->
+  <header id="site-header">
+    <div class="nav-inner">
+      <a href="#" class="logo">Artesanias <span class="highlight-name">Rosa Tasilla</span></a>
+      
+      <nav class="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#catalogo">Colecciones</a>
+        <a href="#taller">Artesanos</a>
+        <a href="#testimonios">Testimonios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Botón del Carrito -->
+        <button id="cart-btn" class="icon-btn" aria-label="Abrir carrito">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.120-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"/></svg>
+          <span id="cart-count" class="cart-badge">0</span>
+        </button>
+
+        <a href="#catalogo" class="btn-dark btn-sm nav-cta">Ver Colección</a>
+
+        <!-- Botón Menú Móvil -->
+        <button id="menu-toggle" class="icon-btn menu-toggle" aria-label="Menú">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Desplegable Móvil -->
+    <div id="mobile-menu" class="mobile-menu hidden">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#catalogo">Colecciones</a></li>
+        <li><a href="#taller">Artesanos</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================================
+         HERO SECTION (INICIO) CON FONDO SANTA APOLONIA
+         ======================================== -->
+    <section id="inicio" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="pill">Hecho a Mano · Comercio Justo</span>
+          <h1 class="hero-title">Arte hecho a mano,<br><span class="italic">historias que perduran</span></h1>
+          <p class="hero-text">Piezas artesanales únicas creadas por manos que heredaron un oficio. Cada objeto lleva dentro la cultura, el tiempo y el alma de quien lo hizo.</p>
+          
+          <div class="hero-cta">
+            <a href="#catalogo" class="btn-dark">Explorar la tienda &rarr;</a>
+            <a href="#taller" class="btn-outline">Conocer a la artesana</a>
+          </div>
+
+          <div class="hero-stats">
+            <div>
+              <div class="stat-num">1</div>
+              <div class="stat-label">Artesana local</div>
+            </div>
+            <div class="divider-v"></div>
+            <div>
+              <div class="stat-num">200+</div>
+              <div class="stat-label">Piezas únicas</div>
+            </div>
+            <div class="divider-v"></div>
+            <div>
+              <div class="stat-num">100%</div>
+              <div class="stat-label">Hecho a mano</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN NUESTRA PROPUESTA
+         ======================================== -->
+    <section class="value-section">
+      <div class="container">
+        <div class="value-grid">
+          <div>
+            <span class="eyebrow">Nuestra Propuesta</span>
+            <h2 class="section-title">Cada compra es un acto de <span class="italic clay">justicia y cultura</span></h2>
+            <p class="lead">Trabajamos directamente con nuestra artesana local, sin intermediarios. El 80% del precio va a las manos que crearon la pieza. Así sostenemos oficios ancestrales y garantizamos que la artesanía siga viva.</p>
+          </div>
+          <div class="value-features">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/></svg>
+              </div>
+              <div>
+                <h3>100% Hecho a mano</h3>
+                <p>Cada pieza se moldea, talla o teje sin maquinaria industrial, respetando el oficio tradicional.</p>
+              </div>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-9m18-11.25h-3.375m-6-4.5h3.375m-3.375 0V3.75m0 2.25h3.375m-3.375 0h-9m0 0v-2.25m0 2.25H3.375"/></svg>
+              </div>
+              <div>
+                <h3>Envío seguro y cuidadoso</h3>
+                <p>Embalaje reciclable y protegido para que tu pieza llegue en perfecto estado a cualquier rincón.</p>
+              </div>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456Z"/></svg>
+              </div>
+              <div>
+                <h3>Piezas únicas e irrepetibles</h3>
+                <p>Ninguna pieza es igual a otra. Las variaciones son la huella de la mano humana.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         CATÁLOGO DE PRODUCTOS
+         ======================================== -->
+    <section id="catalogo" class="catalog-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow center">Colecciones</span>
+          <h2 class="section-title center">Piezas con <span class="italic clay">historia</span></h2>
+          <p class="lead center">Explora nuestra selección de artesanías hechas a mano, organizadas por disciplinas. Cada categoría revela un oficio distinto.</p>
+        </div>
+
+        <!-- Botones de Filtro por Categoría -->
+        <div id="filters-container" class="filters">
+          <button class="filter-btn active" data-filter="all">Todas</button>
+          <button class="filter-btn" data-filter="tejidos">Tejidos a Mano</button>
+          <button class="filter-btn" data-filter="accesorios">Accesorios</button>
+        </div>
+
+        <!-- Cuadrícula de Productos -->
+        <div id="product-grid" class="product-grid">
+
+          <!-- Producto centro de mesa -->
+          <div class="product-card" data-category="tejidos">
+            <div class="product-img-wrap">
+              <img src="img/mesa.jpm.jpg" alt="Centro de mesa" class="product-img">
+              <span class="product-badge">Hecho a mano</span>
+            </div>
+            <div class="product-info">
+              <div class="product-top">
+                <div>
+                  <span class="product-cat">tejidos</span>
+                  <h3 class="product-name">Centro de mesa</h3>
+                </div>
+                <span class="product-price" data-price="45">S/ 45</span>
+              </div>
+              <p class="product-story">Decoración llamativa y radiante para tus mesas</p>
+              <p class="product-artisan">Por: Rosa Tasilla Medina</p>
+              <button class="add-btn" onclick="addCustomToCart(this)">Añadir al Carrito</button>
+            </div>
+          </div>
+
+          <!-- Producto Cojines -->
+          <div class="product-card" data-category="tejidos">
+            <div class="product-img-wrap">
+              <img src="img/tejidito01.jpm.jpg" alt="Cojines" class="product-img">
+              <span class="product-badge">Hecho a mano</span>
+            </div>
+            <div class="product-info">
+              <div class="product-top">
+                <div>
+                  <span class="product-cat">tejidos</span>
+                  <h3 class="product-name">Cojines</h3>
+                </div>
+                <span class="product-price" data-price="20">S/ 20</span>
+              </div>
+              <p class="product-story">Tejido tejido a mano con colores llamativos</p>
+              <p class="product-artisan">Por: Rosa Tasilla Medina</p>
+              <button class="add-btn" onclick="addCustomToCart(this)">Añadir al Carrito</button>
+            </div>
+          </div>
+
+          <!-- Producto Poncho -->
+          <div class="product-card" data-category="tejidos">
+            <div class="product-img-wrap">
+              <img src="img/tejid02.jpm.jpg" alt="Poncho Tradicional Andino" class="product-img">
+              <span class="product-badge">Hecho a mano</span>
+            </div>
+            <div class="product-info">
+              <div class="product-top">
+                <div>
+                  <span class="product-cat">tejidos</span>
+                  <h3 class="product-name">Poncho Tradicional Andino</h3>
+                </div>
+                <span class="product-price" data-price="30">S/ 30</span>
+              </div>
+              <p class="product-story">Poncho tejido a palillo con diseños geométricos inspirados en la iconografía milenaria de la región.</p>
+              <p class="product-artisan">Por: Rosa Tasilla Medina</p>
+              <button class="add-btn" onclick="addCustomToCart(this)">Añadir al Carrito</button>
+            </div>
+          </div>
+
+          <!-- Producto Sombrero -->
+          <div class="product-card" data-category="tejidos">
+            <div class="product-img-wrap">
+              <img src="img/tejido03.jpm.jpg" alt="Sombrero Tradicional Andino" class="product-img">
+              <span class="product-badge">Hecho a mano</span>
+            </div>
+            <div class="product-info">
+              <div class="product-top">
+                <div>
+                  <span class="product-cat">tejidos</span>
+                  <h3 class="product-name">Sombrero Tradicional Andino</h3>
+                </div>
+                <span class="product-price" data-price="20">S/ 20</span>
+              </div>
+              <p class="product-story">Sombrero tejido a mano para el frío cajamarquino</p>
+              <p class="product-artisan">Por: Rosa Tasilla Medina</p>
+              <button class="add-btn" onclick="addCustomToCart(this)">Añadir al Carrito</button>
+            </div>
+          </div>
+
+          <!-- Producto Vinchas -->
+          <div class="product-card" data-category="accesorios">
+            <div class="product-img-wrap">
+              <img src="img/vinchas.jpm.jpg" alt="Vincha Tradicional Andina" class="product-img">
+              <span class="product-badge">Exportado</span>
+            </div>
+            <div class="product-info">
+              <div class="product-top">
+                <div>
+                  <span class="product-cat">Exportados</span>
+                  <h3 class="product-name">Vincha Tradicional Andina</h3>
+                </div>
+                <span class="product-price" data-price="12">S/ 12</span>
+              </div>
+              <p class="product-story">Vinchas para recoger el cabello con colores llamativos</p>
+              <p class="product-artisan">Por: Rosa Tasilla Medina</p>
+              <button class="add-btn" onclick="addCustomToCart(this)">Añadir al Carrito</button>
+            </div>
+          </div>
+
+          <!-- Producto Llaveros -->
+          <div class="product-card" data-category="accesorios">
+            <div class="product-img-wrap">
+              <img src="img/llaveros.jpm.jpg" alt="Llaveros" class="product-img">
+              <span class="product-badge">Exportado</span>
+            </div>
+            <div class="product-info">
+              <div class="product-top">
+                <div>
+                  <span class="product-cat">Exportados</span>
+                  <h3 class="product-name">Llaveros de distintos colores</h3>
+                </div>
+                <span class="product-price" data-price="6">S/ 6</span>
+              </div>
+              <p class="product-story">Llaveros con diseño de la cultura cajamarquina</p>
+              <p class="product-artisan">Por: Rosa Tasilla Medina</p>
+              <button class="add-btn" onclick="addCustomToCart(this)">Añadir al Carrito</button>
+            </div>
+          </div>
+
+          <!-- Producto Billeteras -->
+          <div class="product-card" data-category="accesorios">
+            <div class="product-img-wrap">
+              <img src="img/billeteras.jpm.jpg" alt="Billeteras de mano" class="product-img">
+              <span class="product-badge">Exportado</span>
+            </div>
+            <div class="product-info">
+              <div class="product-top">
+                <div>
+                  <span class="product-cat">Exportado</span>
+                  <h3 class="product-name">Billeteras de mano</h3>
+                </div>
+                <span class="product-price" data-price="10">S/ 10</span>
+              </div>
+              <p class="product-story">Billeteras pequeñas con diseño cajamarquino</p>
+              <p class="product-artisan">Por: Rosa Tasilla Medina</p>
+              <button class="add-btn" onclick="addCustomToCart(this)">Añadir al Carrito</button>
+            </div>
+          </div>
+
+          <!-- Producto Llama -->
+          <div class="product-card" data-category="tejidos">
+            <div class="product-img-wrap">
+              <img src="img/tejido_llama.jpm.jpg" alt="Tejido a mano de llama" class="product-img">
+              <span class="product-badge">Hecho a mano</span>
+            </div>
+            <div class="product-info">
+              <div class="product-top">
+                <div>
+                  <span class="product-cat">accesorios</span>
+                  <h3 class="product-name">Tejido a mano de llama</h3>
+                </div>
+                <span class="product-price" data-price="25">S/ 25</span>
+              </div>
+              <p class="product-story">Tejido hecho a mano en forma de llama.</p>
+              <p class="product-artisan">Por: Rosa Tasilla Medina</p>
+              <button class="add-btn" onclick="addCustomToCart(this)">Añadir al Carrito</button>
+            </div>
+          </div>
+
+          <!-- Producto Máscaras -->
+          <div class="product-card" data-category="accesorios">
+            <div class="product-img-wrap">
+              <img src="img/mascaras.jpm.jpg" alt="Máscaras para Carnavales" class="product-img">
+              <span class="product-badge">Exportado</span>
+            </div>
+            <div class="product-info">
+              <div class="product-top">
+                <div>
+                  <span class="product-cat">Mascaras</span>
+                  <h3 class="product-name">Máscaras para Carnavales</h3>
+                </div>
+                <span class="product-price" data-price="20">S/ 20</span>
+              </div>
+              <p class="product-story">Máscaras para resaltar la pared de tu casa con un estilo Carnavalero</p>
+              <p class="product-artisan">Por: Rosa Tasilla Medina</p>
+              <button class="add-btn" onclick="addCustomToCart(this)">Añadir al Carrito</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN TALLER (ARTESANA)
+         ======================================== -->
+    <section id="taller" class="artisans-section">
+      <div class="container">
+        <div class="artisans-head">
+          <div>
+            <span class="eyebrow clay-light">Historia · Artesana</span>
+            <h2 class="section-title light">La mano detrás de <span class="italic clay-light">cada pieza</span></h2>
+          </div>
+          <p class="lead light-muted">Detrás de cada objeto hay una persona, un oficio heredado y un paisaje. Conócela: su historia es parte de lo que compras.</p>
+        </div>
+
+        <div class="artisan-grid">
+          <div class="artisan-card">
+            <div class="artisan-img-wrap">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZh1DuiSu7hGKsvtSusD5RFvgHocgUFtz5C4mjCHdCwg&s=10" alt="Rosa Tasilla Medina" class="artisan-img">
+            </div>
+            <div class="artisan-info">
+              <span class="artisan-craft">Tejedora Tradicional</span>
+              <h3 class="artisan-name">Rosa Tasilla Medina</h3>
+              <p class="artisan-region">Cajamarca, Perú</p>
+              <p class="artisan-bio">Especialista en la creación de chompas, ponchos y prendas abrigadoras utilizando lana de alta calidad y técnicas heredadas por generaciones en el histórico Cerro Santa Apolonia.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN TESTIMONIOS
+         ======================================== -->
+    <section id="testimonios" class="value-section" style="background: var(--linen-50);">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow center">Testimonios</span>
+          <h2 class="section-title center">Lo que dicen <span class="italic clay">quienes ya tienen</span> una pieza</h2>
+        </div>
+        <div class="product-grid" style="margin-top: 3rem;">
+          <div class="feature-card" style="flex-direction: column; background: #fff;">
+            <p style="font-size: 0.95rem; line-height: 1.6; color: var(--ink-600);">"Compré una chompa de alpaca y llegó impecable. La pieza es aún más bonita en persona y la historia que venía con ella lo hace especial."</p>
+            <div style="margin-top: 1.5rem; border-top: 1px solid var(--clay-100); padding-top: 1rem;">
+              <strong>Cristofer Mantilla. G</strong><br><span style="font-size: 0.8rem; color: var(--ink-400);">Cajamarca, Perú</span>
+            </div>
+          </div>
+          <div class="feature-card" style="flex-direction: column; background: #fff;">
+            <p style="font-size: 0.95rem; line-height: 1.6; color: var(--ink-600);">"El poncho artesanal es el centro de mi vestuario. Cada vez que alguien pregunta, cuento la historia del artesano. Magia pura."</p>
+            <div style="margin-top: 1.5rem; border-top: 1px solid var(--clay-100); padding-top: 1rem;">
+              <strong>Jhon Alex Marin.C</strong><br><span style="font-size: 0.8rem; color: var(--ink-400);">Cajamarca, Perú</span>
+            </div>
+          </div>
+          <div class="feature-card" style="flex-direction: column; background: #fff;">
+            <p style="font-size: 0.95rem; line-height: 1.6; color: var(--ink-600);">"Me encanta saber que cada compra apoya directamente a quien hace la pieza. Comercio justo de verdad."</p>
+            <div style="margin-top: 1.5rem; border-top: 1px solid var(--clay-100); padding-top: 1rem;">
+              <strong>Jhoselin Chacon. R</strong><br><span style="font-size: 0.8rem; color: var(--ink-400);">Cajamarca, Perú</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN PEDIDOS Y CONSULTAS PERSONALIZADAS
+         ======================================== -->
+    <section class="artisans-section" style="padding: 4.5rem 0; border-top: 1px solid rgba(255,255,255,0.08);">
+      <div class="container" style="display: flex; flex-direction: column; gap: 2rem; align-items: center; text-align: center;">
+        <div>
+          <span class="eyebrow clay-light">Atención Directa</span>
+          <h2 class="section-title light" style="font-size: 2.25rem;">¿Deseas una pieza <span class="italic clay-light">a medida</span>?</h2>
+          <p class="lead light-muted" style="max-width: 38rem; margin: 0.75rem auto 0;">Creamos chompas, ponchos y prendas personalizadas según tus preferencias. Consúltanos directamente por WhatsApp.</p>
+        </div>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
+          <a href="https://wa.me/51918500794?text=Hola%2C%20deseo%20consultar%20sobre%20un%20pedido%20personalizado" target="_blank" class="btn-whatsapp-custom">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414Z"/></svg>
+            <span>Consultar por WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================
+       FOOTER (CONTACTO)
+       ======================================== -->
+  <footer id="contacto" class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <h3 class="footer-logo">Artesanias <span class="highlight-name">Rosa Tasilla</span></h3>
+          <p class="light-muted">Comercio justo con artesana local. Piezas hechas a mano que cuentan historias y sostienen oficios.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#catalogo">Colecciones</a></li>
+            <li><a href="#taller">Artesana</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Tienda</h4>
+          <ul>
+            <li><span>Tejidos</span></li>
+            <li><span>Accesorios</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ayuda</h4>
+          <ul>
+            <li><span>Envíos y devoluciones</span></li>
+            <li><span>Cuidado de las piezas</span></li>
+            <li><span>Aviso de privacidad</span></li>
+            <li><span>Términos y condiciones</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Artesanias Rosa Tasilla. Todos los derechos reservados.</p>
+        <p class="italic">Hecho con respeto por el oficio artesanal en Cajamarca.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================
+       CARRITO LATERAL (DRAWER)
+       ======================================== -->
+  <div id="cart-overlay" class="overlay hidden"></div>
+  <aside id="cart-drawer" class="cart-drawer">
+    <div class="cart-header">
+      <div class="cart-title-wrap">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.120-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"/></svg>
+        <h2>Tu Carrito</h2>
+      </div>
+      <button id="close-cart" class="icon-btn" aria-label="Cerrar carrito">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    
+    <div id="cart-body" class="cart-body"></div>
+
+    <div class="cart-footer">
+      <div class="cart-subtotal">
+        <span>Subtotal:</span>
+        <span id="cart-total">S/ 0.00</span>
+      </div>
+      <button id="checkout-whatsapp" class="checkout-btn">
+        Continuar al Formulario de Pago
+      </button>
+    </div>
+  </aside>
+
+  <!-- ========================================
+       DRAWER FINALIZAR COMPRA (DERECHA)
+       ======================================== -->
+  <div id="checkout-overlay" class="overlay hidden"></div>
+  <aside id="checkout-drawer" class="checkout-drawer">
+    <div class="checkout-header">
+      <div>
+        <h2 class="checkout-title">Finalizar Compra</h2>
+        <p class="checkout-subtitle">Completa tus datos para el envío o recojo.</p>
+      </div>
+      <button id="close-checkout" class="icon-btn" aria-label="Cerrar">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="checkout-body">
+      <!-- Cuadro Yape -->
+      <div class="yape-box">
+        <span class="yape-tag">Yapea a Rosa Tasilla</span>
+        <div id="checkout-total-amount" class="yape-amount">S/ 0.00</div>
+        <div class="yape-number">918 500 794</div>
+      </div>
+
+      <!-- Formulario de Envío -->
+      <form id="checkout-form" class="checkout-form">
+        <div class="form-group">
+          <input type="text" id="cust-name" placeholder="Nombres Completos" required>
+        </div>
+        <div class="form-group">
+          <input type="text" id="cust-dni" placeholder="DNI" maxlength="8" required>
+        </div>
+        <div class="form-group">
+          <input type="tel" id="cust-phone" placeholder="Teléfono / Celular" required>
+        </div>
+        <div class="form-group">
+          <input type="text" id="cust-address" placeholder="Dirección exacta en Cajamarca" required>
+        </div>
+        <div class="form-group">
+          <input type="text" id="cust-ref" placeholder="Referencia (ej. Frente a parque / Puerta color negro)">
+        </div>
+        
+        <!-- Adjuntar Captura -->
+        <div class="form-group">
+          <label for="cust-proof" class="file-label">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5"/></svg>
+            <span id="file-label-text">Adjuntar captura de Yape</span>
+          </label>
+          <input type="file" id="cust-proof" accept="image/*" class="hidden-file-input">
+        </div>
+
+        <!-- Cartelito de aviso inteligente -->
+        <div id="proof-alert-box" class="whatsapp-notice">
+          Se abrirá WhatsApp con todos tus datos. <strong>Adjunta o pega (Ctrl + V) tu captura allí.</strong>
+        </div>
+
+        <button type="submit" class="btn-whatsapp-send">
+          Enviar Pedido por WhatsApp
+        </button>
+      </form>
+    </div>
+  </aside>
+
+  <!-- Archivo JavaScript Principal -->
+  <script src="main.js"></script>
+</body>
+</html>
